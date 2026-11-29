@@ -1,4 +1,4 @@
-# Megan 
+# Meg
 ## Mainer | Web designer | Systems guru 
 Check out some of my work and experience!
 
